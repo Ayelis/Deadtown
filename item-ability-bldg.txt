@@ -1,0 +1,144 @@
+  giveItem(); //random weapon
+
+  giveItem(1); //FAK
+  giveItem(2); //binoculars
+  giveItem(3); //GPS Unit
+  giveItem(4); //Radio
+  giveItem(5); //phone
+  giveItem(6); //DNA Extractor
+  giveItem(7); //Generator
+  giveItem(8); //Transceiver
+  giveItem(9); //Syringe
+  giveItem(10); //flare gun
+  giveItem(11,6); //pistol, 6 bullets
+  giveItem(12,2); //shotgun, 2 bullets
+  giveItem(13); //pistol clip
+  giveItem(14); //shotgun shell
+  giveItem(15); //Fuel Can
+  giveItem(16); //kevlar
+  giveItem(17); //video camera
+  giveItem(18); //Fire Axe
+  giveItem(19); //Knife
+  giveItem(20); //Crowbar
+  giveItem(21); //Baseball Bat
+  giveItem(22); //Ski Pole
+  giveItem(23); //Tennis Racket
+  giveItem(24); //Length of Pipe
+  giveItem(25); //Cricket Bat
+  giveItem(26); //Fencing Foil
+  giveItem(27); //Golf Club
+  giveItem(28); //Hockey Stick
+  giveItem(29); //Pool Cue
+  giveItem(30); //Crucifix
+  giveItem(31); //Book
+  giveItem(32); //Poetry Book
+  giveItem(33); //Newspaper
+  giveItem(34); //Beer Bottle
+  giveItem(35); //Wine Bottle
+  giveItem(36); //Spray Can
+  giveItem(37); //Wire Cutters
+  giveItem(38); //Tool Box
+  giveItem(39,n); //Painting, type n
+  giveItem(40,n); //Glass Piece, type n
+  giveItem(41,n); //Sculpture, type n
+  giveItem(42,n); //Skeleton, type n
+  giveItem(43,n); //Statue, type n
+  giveItem(44,n); //Stuffed Animal, type n
+  giveItem(45,n); //Tapestry, type n
+  giveItem(46,n); //Christmas Lights, color n
+  giveItem(47); //Dead Fir Tree
+  giveItem(48); //Plastic Christmas Tree
+  giveItem(49); //Pumpkins 
+  giveItem(50); //Stale Candy
+
+  giveAbility(1); //range training
+   giveAbility(2); //handgun training
+    giveAbility(3); //adv handgun training
+   giveAbility(4); //shotgun training
+    giveAbility(5); //adv shotgun training
+  giveAbility(6); //basic melee
+   giveAbility(7); //knife training
+   giveAbility(8); //axe training
+  giveAbility(9); //parkour
+  giveAbility(10); //zombicom employment
+   giveAbility(11); //lab experience
+    giveAbility(12); //net access
+  giveAbility(13); //first aid
+   giveAbility(14); //surgery
+  giveAbility(15); //diagnosis
+  giveAbility(16); //shopping
+   giveAbility(17); //bargains
+  giveAbility(18); //tagging
+  giveAbility(19); //body building
+  giveAbility(20); //construction
+  giveAbility(21); //radios
+    giveAbility(22); //headshots
+  giveAbility(23); //scent fear
+   giveAbility(24); //scent blood
+   giveAbility(25); //scent trail
+   giveAbility(26); //scent death
+  giveAbility(27); //digestion
+   giveAbility(28); //infectious bite
+  giveAbility(29); //vigour mortis
+   giveAbility(30); //neck lurch
+   giveAbility(31); //death grip
+   giveAbility(32); //rend flesh
+   giveAbility(33); //tangling grasp
+   giveAbility(34); //feeding drag
+  giveAbility(35); //memories of life
+   giveAbility(36); //death rattle
+   giveAbility(37); //feeding groan
+   giveAbility(38); //ransack
+   giveAbility(39); //flailing gesture
+  giveAbility(40); //lurching gait
+   giveAbility(41); //ankle grab
+  giveAbility(42); //brain rot
+   giveAbility(43); //flesh rot
+
+    case 0: return "Street"; break;
+    case 1: return "Parking Garage"; break;
+    case 2: return "Cemetary"; break;
+    case 3: return "Zoo"; break;
+    case 4: return "Fountain"; break;
+    case 5: return "Monument"; break;
+    case 6: return "Park"; break;
+    case 7: return "Field"; break;
+    
+    case 8: return "Cathedral"; break;
+    case 9: return "Mall"; break;
+    case 10: return "Mansion"; break;
+    case 11: return "Power Station"; break;
+    case 12: return "Stadium"; break;
+    
+    case 13: return "Zoo Enclosure"; break;
+    case 14: return "Bar"; break;
+    case 15: return "Rail Station"; break;
+    case 16: return "School"; break;
+    case 17: return "Tower"; break;
+    case 18: return "Warehouse"; break;
+    case 19: return "Mechanic Shop"; break;
+    case 20: return "Club"; break;
+    case 21: return "Factory"; break;
+    case 22: return "Bank"; break;
+    case 23: return "Building"; break;
+    case 24: return "Church"; break;
+    case 25: return "Cinema"; break;
+    case 26: return "Hotel"; break;
+    case 27: return "Junkyard"; break;
+    case 28: return "Library"; break;
+    case 29: return "Museum"; break;
+    case 30: return "ZomboCom Facility"; break;
+    case 31: return "Hospital"; break;
+    case 32: return "Police Station"; break;
+    case 33: return "Fire Station"; break;
+    
+    case 34: return "Fort Gatehouse";
+    case 35: return "Fort Armory";
+    case 36: return "Fort Exercise Yard";
+    case 37: return "Fort Barracks";
+    case 38: return "Fort Infirmary";
+    case 39: return "Fort Storehouse";
+    case 40: return "Fort Training Ground";
+    case 41: return "Fort Vehicle Depot";
+    
+    case 42: return "River"; break;

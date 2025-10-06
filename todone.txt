@@ -1,0 +1,282 @@
+//-----------------------------------------------------
+
+//Todo:
+//zombie.css - images ./ **
+//zombie.css - all blue, no green ./ *
+//Index.php - SignUp pages ./ ***
+//Index.php - Suburb design ./ ***
+//Index.php - Suburb names ./ *
+//Index.php - Correct map pivot ./ **
+//Index.php - Backup ./ *
+//Index.php - Map/Item/Action page - Map Blocks/Images/Names/Movement/Ruins ./ *******
+//Index.php - Map/Item/Action page - Description Flavor * ./
+//Index.php - Map/Item/Action page - Map Malls/Buildings ***** ./
+//facebook.php - Facebook integration crap ./
+//Index.php - Map/Item/Action page - Map Walk Straight * ./
+//Index.php - Map/Item/Action page - Actions Enter/Leave * ./
+//Index.php - Map/Item/Action page - Actions Refresh * ./
+//Index.php - Map/Item/Action page - Actions Lateral Leave * ./
+//Index.php - Map/Item/Action page - Actions Lateral Ruins * ./
+//Index.php - Map/Item/Action page - Actions Lateral Parkour * ./
+//Index.php - Map/Item/Action page - Actions Search ** ./
+//Index.php - Map/Item/Action page - Items Drop * ./
+//April 12, 13
+//Index.php - Map/Item/Action page - Map People # ** ./
+//Index.php - Map/Item/Action page - Description See People ** ./
+//Index.php - Map/Item/Action page - Description See Zombies ** ./
+//Index.php - Map/Item/Action page - Description See Bodies ** ./
+//Index.php - Profile page * ./
+//Index.php - Map/Item/Action page - Actions Lateral Large Building * ./
+
+//Index.php - Map/Item/Action page - Items Use Useless** ./
+
+//Index.php - Map/Item/Action page - Items Use Gen ** ./
+//Index.php - Map/Item/Action page - Items Use Fuel Can** ./
+//Index.php - Map/Item/Action page - Items Use Clips ** ./
+//Index.php - Map/Item/Action page - Items Use Slugs ** ./
+
+//Facebook "Mods"/"Block Adders" ./
+
+//Index.php - Map/Item/Action page - Items Attack * ./
+//Index.php - Map/Item/Action page - Items Use FAK ** ./
+//Index.php - Map/Item/Action page - Items KO * ./
+//Index.php - Map/Item/Action page - Actions Dump Body ** ./
+
+//Index.php - Map/Item/Action page - Actions Barricade ** ./
+
+//Index.php - Map/Item/Action page - Skill knife/axe/revolver/shotgun/vigor ** ./
+//Index.php - Map/Item/Action page - Fixed items drop for ammo-less objects * ./
+
+//Index.php - Map/Item/Action page - Items Use Syringe** ./
+//Checkname.php - Random unused name suggestions? ./
+
+//---------------------------------------------------
+//---todo---
+//Index.php - Map/Item/Action page - Items Attack Flare Gun**
+//Index.php - Map/Item/Action page - Items Attack Fueled Flare Gun**
+//Index.php - Map/Item/Action page - Items Gas Soak **
+//Index.php - Map/Item/Action page - Items Flak **
+
+//Index.php - Map/Item/Action page - Skill Shopping - Mall Stores Dropdown **
+
+//Index.php - Map/Item/Action page - Actions Attack Gen **
+//Index.php - Map/Item/Action page - Actions Attack Transceiver **
+
+//Index.php - Map/Item/Action page - Last Action **
+//Index.php - Map/Item/Action page - 5 Day Protection **
+
+//Index.php - Map/Item/Action page - Actions Speak **
+//Index.php - Map/Item/Action page - Items Use Flare Gun**
+//Index.php - Map/Item/Action page - Items Graffiti *
+//Index.php - Map/Item/Action page - Items Setup Transceiver **
+//Index.php - Map/Item/Action page - Items Tune Transceiver **
+//Index.php - Map/Item/Action page - Items Broadcast *
+//Index.php - Map/Item/Action page - Skills Broadcast Special *
+//Index.php - Map/Item/Action page - Items Radio Listen *
+//Index.php - Map/Item/Action page - Items Tune Radio *
+
+//Profile.php - Profile Settings page *
+
+//Index.php - Map/Item/Action page - Items Wirecutters **
+//Index.php - Map/Item/Action page - Items Chains **
+//Index.php - Map/Item/Action page - Actions Chains **
+
+//Index.php - Map/Item/Action page - Items Book **
+//Index.php - Map/Item/Action page - Items Poetry **
+//Index.php - Map/Item/Action page - Items Newspaper **
+
+//Index.php - Map/Item/Action page - Items Use Binoculars **
+
+//Index.php - Map/Item/Action page - Actions Lateral Fort *
+
+//---bugs---
+//Index.php - Map/Item/Action page - [session]
+
+//---details---
+//Index.php - Map/Item/Action page - Items Holiday **
+
+//Index.php - Intro pages *
+
+//Index.php - Map/Item/Action page - Map People Name? **
+//1 healthy name, 1 injured name
+
+//Index.php - Map/Item/Action page - Description Decor Items **
+
+//Stats.php - Stats page *
+
+//Profile.php - Profile Clothing **
+Bloodstains
+
+//---------------------------------------------------
+
+//Index.php - Skills page **
+
+//Index.php - Map/Item/Action page - Skill Construction **
+//Index.php - Map/Item/Action page - Actions Repair Gen **
+//Index.php - Map/Item/Action page - Actions Repair Transceiver **
+//Index.php - Map/Item/Action page - Actions Repair Ruin **
+
+//Index.php - Map/Item/Action page - Skill Ransack **
+//Index.php - Map/Item/Action page - Actions Ruin **
+
+//Index.php - Map/Item/Action page - Skill ZC**
+//Index.php - Map/Item/Action page - Items Use DNA**
+//Index.php - Map/Item/Action page - Skill ZC2**
+//Index.php - Map/Item/Action page - Items Use Syringe**
+//Index.php - Map/Item/Action page - Skill ZC3**
+//Index.php - Map/Item/Action page - Areas Revive Rotter**
+//Index.php - Map/Item/Action page - Areas Make Syringe**
+//Index.php - Map/Item/Action page - Areas Use Net**
+
+//Index.php - Map/Item/Action page - Actions Doors **
+//Index.php - Map/Item/Action page - Skill Memories **
+//Index.php - Map/Item/Action page - Actions Doors **
+Remove zombies to close door
+Close door to cade
+Break down door (5ap)
+Zombies; Leave building with closed doors, open door
+
+//Index.php - Contacts page **
+//Index.php - Map/Item/Action page - Items Use Cellphone *
+//Index.php - Map/Item/Action page - Items Cellphone Beep! *
+//Index.php - Map/Item/Action page - Buildings Cellphone Towers *
+
+//---------------------------------------------------
+
+//Facebook Friend motivators
+//Facebook donate motivator
+
+//End Game Scenarios / Multi City
+/*
+//---new---
+Buildings with nobody in them are *2 to collapse!
+# Very Strongly Barricaded: Railways, Churches, Libraries, and Schools
+# Heavily Barricaded: Junkyards, Non-NT Buildings, Cathedrals, Malls, Hospitals, Towers, Cinemas, Hotels, and Stadiums
+# Very Heavily Barricaded: Museums, Zoos, NT Buildings, Auto Repair Shops, Factories, Warehouses, Fire Stations, Arms, Clubs
+# Extremely Heavily Barricaded: Armouries, Banks, Police Stations, Mansions, Power Stations 
+
+Report survivors attacking <=VSB cades
+Report survivors destroying generators, radios
+
+
+4% knives Bars, Clubs, Museums
+3% knives Schools/Hotels/Hospitals
+FAKS in School
+Railways:     * Newspaper - 5% chance
+Railways:     * Spray Can - 3% chance
+Railways:     * Beer - 2% chance
+Railways:     * Wine - 1% chance 
+
+Factories build: Radios/Crowbar/Knife/Axe 10AP
+
+Powered Pub Beer 2hp 35% search
+Cemetery feeding XP
+
+<=VSB
+There {are a few zombies/is a horde of zombies}
+and {a few survivors/a group of survivors} outside.
+
+Tall building: [Look out window]
+
+Pathogenic liquid?
+Portable fencing?
+Selectable music?
+Alarm Systems?
+Power/Phone network monitoring board in powered power stations?
+Bibles?
+
+Atmospherics; ONCE @ 5 days
+"A crashing noise comes from the barricades."
+"The barricades shake - was it the wind, or is there something out there?"
+Car alarms? Fire alarms?
+
+//---------------------------------------------------
+
+Items coded;
+beer
+wine
+crucifix
+crowbar bat pipe bat foil club stick cue pole racket z
+clip
+shell
+fuel can generator
+fuel can attack
+gps unit
+generator
+generator damage
+knife
+axe
+revolver
+shotgun
+
+Not coded;
+flare gun attack/flare gun burn
+fuel can soak
+book/poetry/newspaper
+newspaper attack
+flak jacket z
+
+flare gun send
+spray
+cellphone send/cellphone listen z
+transceiver/transceiver damage
+radio tune/radio listen z
+
+binoculars
+
+wirecutters
+museum
+lights/trees/pumpkins
+
+Coded, unskilled
+generator repair
+
+Not coded unskilled;
+extractor
+syringe
+transceiver repair
+
+--------------------------------------------
+zombocom
+ zombolab
+  zombonet
+
+diagnosis (same refresh!)
+
+shopping
+ bargains
+
+tagging
+construction ./
+radios
+headshots
+
+---
+
+fear [room] [wounded[24], dying[12] shown]
+ blood [room] [diagnose]
+ trail [chat]
+ death [room/skill] [sense nearby zeds/bodies?, smell ZC bodies]
+
+digestion [tactic] HP=+biteHP
+ bite [tactic] [bite=Infect]
+
+mortis [tactic] +10% claw/bite/head/drag ./
+ lurch [tactic] +10% bite
+ grip [tactic] +15% hand
+ rend [tactic] +1hp hand
+ grasp [tactic] (if hand, +10% attack)
+ drag [attack] (leave+dump 12hp survivors)
+
+memories [skill] [open barricade 255]
+ rattle [skill] [ki-talk]
+ groan [skill] [flare]
+ ransack [skill] [ruin]
+ gesture [skill] [point-chat]
+
+gait [tactic] [walk 1-ap]
+ anklegrab [tactic] [stand -1ap]
+
+brainrot [tactic] [scan=chance, revive=ZomboNet]
+ fleshrot [tactic] [Body+FAK]
+*/

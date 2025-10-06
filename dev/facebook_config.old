@@ -1,0 +1,66 @@
+<?php
+$apikey = 'ccfe87ae5147e49dc07f840dd3cd48a1';
+$apisecret = '58ae87b5a11266735c5e6ed70c6fb3d1';
+
+$facebook=new Facebook($apikey, $apisecret);
+
+//For FBML
+//$facebook->require_frame(); //Force users to redirect to facebook if they try to access this page on Sharia
+
+//$user = $facebook->require_login(); //Force users to login to facebook before they can see the app
+
+//Sneaky infinite login
+//$facebook->api_client->user = 1008137126;
+//$facebook->api_client->session_key = J6BDOD;
+//$facebook->api_client->expires = 0;
+
+if (@$facebook->api_client->error_code) {
+     return t('Unable to load profile from facebook');
+   }
+
+//========================
+// Facebook Vars Start
+//========================
+
+  //Facebook Datas
+//  $uid = $user; //$facebook->api_client->users_getLoggedInUser();
+
+if($uid = $facebook->get_loggedin_user()){
+    try {
+        $facebook->api_client->fql_query('SELECT uid FROM user WHERE uid='.$uid);
+    } catch (Exception $ex) {
+        $facebook->clear_cookie_state();
+        unset($uid);
+    }
+}
+
+  if($uid){
+
+   try {
+    if (!$facebook->api_client->users_isAppUser()) {
+      $facebook->redirect($facebook->get_add_url());
+    }else{
+      $user_details = @$facebook->api_client->users_getInfo($uid,'last_name,first_name,name,locale,profile_url,sex');
+
+      //Profile Datas
+      $_SESSION['fid']=$uid;
+      $_SESSION['fname']=$user_details[0]['first_name'];
+      $_SESSION['lname']=$user_details[0]['last_name'];
+
+      $_SESSION['name']=$_POST['newusername'];
+      if($_SESSION['name']=="") $_SESSION['name']=$_SESSION['fname']." ".$_SESSION['lname'];
+      if($_SESSION['name']==" ") $_SESSION['name']=$user_details[0]['name'];
+
+      $_SESSION['locale']=$user_details[0]['locale'];
+      $_SESSION['url']=$user_details[0]['profile_url'];
+      $_SESSION['sex']=$user_details[0]['sex'];
+    }
+   } catch (Exception $ex) {
+        //this will clear cookies for your app and redirect them to a login prompt
+        $facebook->set_user(null, null);
+//        $facebook->redirect('/facebook');
+        exit;
+    }
+  }
+
+?>

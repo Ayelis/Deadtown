@@ -1,0 +1,164 @@
+//Todo: (Scroll down for original)
+//Put in telephone masts;
+//A 6x6 block in the center of every suburb...
+//Repeat these queries to select cellphone towers!
+//update Suburbs set CellX=(Xoverten*10+2+floor(1+rand()*(6))), CellY=(Yoverten*10+2+floor(1+rand()*(6))) WHERE CellX=0 AND CellY=0
+//UPDATE Suburbs AS t1 JOIN Suburbs AS t2 ON t1.Name = t2.Name LEFT JOIN Map AS t3 ON t2.CellX = t3.X AND t2.CellY=t3.Y SET t1.Debug = t3.BuildingType;
+//UPDATE Suburbs SET CellX=0, CellY=0 where Debug NOT in (15,16,17,18,19,20,21,23,24,26,28,29)
+//select count(*) from Suburbs where CellX=0
+
+//Change some Hotels to Motels
+
+//Move buidings out of the way of rivers!
+
+//Dark Ruin Repair
+//Dark Graffiti
+//Dark decor
+//Dark search rates
+
+//ruin freerunning
+//ruin clothes
+//ruin barricade submit!
+
+//
+//Zombies - An "Urban Dead"-clone facebook meta-game.
+//Copyright 2010, Cursed Tower Innovations
+//Programmed by Brian Nelson, Steven Mattison
+//
+//March 12/13 2010 - Preliminary design, Choose name, Logo, etc
+//March 15 - Static pages, Basic PHP pages/Create Database/Register
+//March 19 - Suburb design/Create Map
+//March 21/22/23 - Acquire resources, Design functions/Descriptions
+//March 31 - Database Design/Metrics/Large Buildings
+//April 04 - Finalize Map Automation/Structure Placer
+//April 06/07 - Building entry mechanics
+//April 08/09 - Lateral motion mechanics
+//April 10 - Search mechanics/Outside/Drop item
+//April 11 - Completed Search mechanics. Mall and Museum under construction.
+//April 12/13 - See other people, see profiles, move through large buildings [without sessions!]
+//April 14/15 - Skills
+//April 16/17 - Attacks
+//April 18 - Reloading/Generators
+//April 19 - Refuelling/Facebook Friends/Beer/Wine/FAK yourself/Check UserName
+//April 20 - Diagnose/FAK everyone else, General debugging
+//April 21 - Zombie debugging/Barricades/Death/Bodies/Dumping/FAK XP/Rising/Bloodstains/More Profiles
+//May 02 - Debugging: No items drop options, No items unarmed options, Stylesheet
+//July 11 - Debugging: Skills, Facebook Config
+//August 04 - Skills
+//August 05 - Skills/Flare attacks/Newspaper attacks on Pacifism Day
+//August 06 - Inventory/Headshots/HasAbility/Cache/Attack/Repair/Barricade/Fleshrot/Kevlar
+//August 07 - Fix Facebook Config (FTMP)/Cache/Setup/Repair/Flares/Speak/Rattle/Moan/BrainRot/Dark/Ruin/NearSurvivor/Soak/Revive/Intro
+
+// Done!
+// Movement/Search Mechanics
+// -fort, -mall, -museum, -5 day idle
+// Generator Mechanics
+// -radios, -hit %, -gas runs out
+// Battle Mechanics
+// -rez, -flare, -gas/flare
+
+// Coming soon!
+// Chat Mechanics
+// Skills
+// Profile Edit
+// Flavor Texts/Decor/Holiday
+// Admin scripts
+// Facebook Integrations/FriendTokens/SMS
+// AP/IP/Donations
+// debugging
+
+//Fatal error:  Cannot use string offset as an array in /var/www/www.cursedtower.com/accursed/zombie/facebook_config.php on line 44
+
+//Other databases: Map, Wearing, Skills, Objects, Ability, Inventory
+
+//create table Map (Name varchar(64), BuildingType int(1), Barricade int(1), Ruined int(1), InsideBloodLevel int(1), InSpray varchar(50), OutSpray varchar(50), GenLevel int(1), RadioLevel int(1), RadioStation float, X int(1), Y int(1), TilePiece char, GasLevel int(1), RuinedAt datetime, Genned int(1))
+
+//create table zombies.Suburbs (Xoverten int(1), Yoverten int(1), Name varchar(32), CellX int(1), CellY int(1))
+
+//create table zombies.Skills (SkillID int(1), SkillName varchar(32), SkillDesc varchar(128), Parent int(1))
+//create table zombies.Objects (ObjectID int(1), BuildingType int(1), ItemType int(1), ItemName varchar(32), Weight int(1), Percentage int(1))
+//create table zombies.Wearing (ClothesID int(1), BuildingType int(1), ClothesType int(1), ClothesName varchar(128))
+
+//create table zombies.Ability (PlayerID int(11), SkillID int(1))
+//create table zombies.Inventory (PlayerID int(11), ObjectID int(1), Number int(1), Ammo int(1), Channel float)
+
+//create table zombies.Queue (FromID int(11), Temporal datetime, Type int(1), X int(1), Y int(1), Inside int(1), Channel float, ToID int(11), Details varchar(256), Times int(1))
+
+//Types:
+//1 - Chat
+//2 - Radio
+//3 - Cellphone
+//4 - Flare
+//5 - Groan
+//6 - Attack
+//7 - Dump
+
+
+//-----------------------------------------------------
+//Todo:
+//-----------------------------------------------------
+//Do Soon: (Beginner Items, Basic mechanics)
+//Index.php - Skills page **
+//Index.php - Map/Item/Action page - Last Action **
+//Index.php - Map/Item/Action page - >5 Day Protection **
+//Index.php - Map/Item/Action page - Items Flak Jacket **
+//Index.php - Map/Item/Action page - Items Use Binoculars **
+//Index.php - Map/Item/Action page - Items Flare Gun**
+//Index.php - Map/Item/Action page - Items Graffiti *
+//Profile.php - Profile Settings page *
+//Facebook Friend motivators
+//Facebook donate motivator
+//Index.php - Map/Item/Action page - [session bugs]
+//Index.php - Map/Item/Action page - [frame bugs]
+//---------------------------------------------------
+//Do: (Queueing)
+//Index.php - Map/Item/Action page - Actions Speak **
+//Index.php - Map/Item/Action page - Skills Broadcast *
+//Index.php - Map/Item/Action page - Items Transceiver **
+//Index.php - Map/Item/Action page - Items Radio *
+//Index.php - Map/Item/Action page - Buildings Cellphone Towers *
+//Index.php - Map/Item/Action page - Items Use Cellphone *
+//Index.php - Contacts page **
+//---------------------------------------------------
+//Do: (Zombocom Mechanics)
+//Index.php - Map/Item/Action page - Skill ZC**
+//Index.php - Map/Item/Action page - Skill ZC2**
+//Index.php - Map/Item/Action page - Skill ZC3**
+//Index.php - Map/Item/Action page - Items Use DNA**
+//Index.php - Map/Item/Action page - Areas Use Net**
+//Index.php - Map/Item/Action page - Areas Make Syringe**
+//Index.php - Map/Item/Action page - Areas Revive Rotter**
+//---------------------------------------------------
+//Do: (Items, Buildings)
+//Index.php - Map/Item/Action page - Items Fuel Can**
+//Index.php - Map/Item/Action page - Actions Lateral Fort *
+//Index.php - Map/Item/Action page - Skill Shopping - Mall Stores Dropdown **
+//Index.php - Map/Item/Action page - Items Book **
+//Index.php - Map/Item/Action page - Items Poetry **
+//Index.php - Map/Item/Action page - Items Newspaper **
+//Index.php - Map/Item/Action page - Items Wirecutters **
+//Index.php - Map/Item/Action page - Items Chains **
+//Index.php - Map/Item/Action page - Actions Chains **
+//Index.php - Map/Item/Action page - Description Decor Items **
+//Index.php - Map/Item/Action page - Items Holiday **
+//---------------------------------------------------
+//Do: (Barricade Mechanics)
+//Index.php - Map/Item/Action page - Skill Construction **
+//Index.php - Map/Item/Action page - Actions Doors ** (zombies, cading, breaking)
+Remove zombies to close door
+Close door to cade
+//Index.php - Map/Item/Action page - Skill Memories **
+Memories open door (1ap)
+Break down door (5ap)
+Zombies; Leave building with closed doors, open door
+//Index.php - Map/Item/Action page - Skill Ransack **
+//Index.php - Map/Item/Action page - Actions Attack Gen **
+//Index.php - Map/Item/Action page - Actions Attack Transceiver **
+//---------------------------------------------------
+//Maybe Do: (Vague/Useless Stuff)
+//Index.php - Map/Item/Action page - Map People Name? **
+//Index.php - Intro pages *
+//Profile.php - Profile Clothing **
+Bloodstains
+//Stats.php - Stats page *
+//---------------------------------------------------
